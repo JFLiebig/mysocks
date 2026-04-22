@@ -5,7 +5,7 @@ with open("CMakeLists.txt", "r") as f:
     lines = f.readlines()
 
 # 1. Update cmake_minimum_required
-lines[0] = "cmake_minimum_required(VERSION 3.5)\n"
+lines[0] = "cmake_minimum_required(VERSION 3.18)\n"
 
 # 2. Remove macros use_c99 and use_c11 (lines 13-33)
 del lines[12:33]
